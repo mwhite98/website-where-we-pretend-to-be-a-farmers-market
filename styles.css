@@ -364,6 +364,30 @@ main #entrance {
   right: 30px;
 }
 
+/* honey stall */
+.stall:has(img#stall-1-5) {
+  position: relative;
+  height: 120%;
+}
+
+.stall img#stall-1-5-bee-1 {
+  position: absolute;
+  width: 20px;
+  height: auto;
+
+  top: 30px;
+  right: 10px;
+}
+
+.stall img#stall-1-5-bee-2 {
+  position: absolute;
+  width: 20px;
+  height: auto;
+
+  top: 40px;
+  left: 20px;
+}
+
 /* fish stall */
 .stall img#stall-4-3 {
   height: 120%;
