@@ -364,6 +364,11 @@ main #entrance {
   right: 30px;
 }
 
+/* sheep pen */
+.stall:has(img#stall-1-5) .wares-item {
+  width: 40px;
+}
+
 /* fish stall */
 .stall img#stall-4-3 {
   height: 120%;
