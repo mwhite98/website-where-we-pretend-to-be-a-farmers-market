@@ -369,6 +369,11 @@ main #entrance {
   width: 40px;
 }
 
+/* garlic stall */
+.stall:has(img#stall-3-2) {
+  height: 120px;
+}
+
 /* fish stall */
 .stall img#stall-4-3 {
   height: 120%;
@@ -467,12 +472,18 @@ main #entrance {
   border-radius: 5px;
 }
 
+#bulletin-board form {
+  display: flex;
+  flex-wrap: nowrap;
+}
+
 #bulletin-board form input {
   width: calc(100% - 48px);
 }
 
 #bulletin-board form input, button {
   margin: auto;
+  padding: 1px 4px;
   font-family: Hershey-Noailles;
   color: var(--font-color);
 }

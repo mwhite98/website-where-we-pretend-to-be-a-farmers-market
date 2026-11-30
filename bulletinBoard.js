@@ -37,7 +37,7 @@ playhtml.register('bulletin-board', {
       </ul>
       </div>
       <form @submit=${sign}>
-        <input placeholder="Post to the Bulletin Board!" />
+        <input id="bulletin-board-input" placeholder="Post to the Bulletin Board!" />
         <button type="submit">Pin</button>
       </form>
       </div>
