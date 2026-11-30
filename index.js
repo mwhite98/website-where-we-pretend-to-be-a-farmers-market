@@ -1,5 +1,5 @@
 import { html, playhtml } from "https://unpkg.com/playhtml@latest"
-playhtml.init({
+await playhtml.init({
   cursors: {
     enabled: true,
     room: "page"
